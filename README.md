@@ -28,6 +28,3 @@ Until code-signing certificates are provisioned, installers are not signed:
 
 Issues and feature requests: contact your SimpliServ administrator or email support@simpliserv.com.
 
-## License
-
-SimpliPrint is a fork of [QZ Tray](https://github.com/qzind/tray) (LGPL-2.1). See the binary `LICENSE.txt` bundled with each installer.
